@@ -1,0 +1,26 @@
+{
+  "agents": [
+    {
+      "name": "Voice Receptionist Agent",
+      "agent_id": "6994b9c5fcfde4a00291edba",
+      "type": "voice",
+      "rag_id": "6994b9a5869797813b0a0b84",
+      "rag_name": "businessinfokbktd5",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_voice": true,
+      "has_kb": true
+    },
+    {
+      "name": "Call Insights Agent",
+      "agent_id": "6994b9c5fcfde4a00291edbc",
+      "type": "chat",
+      "rag_id": "6994b9a5869797813b0a0b86",
+      "rag_name": "calllogskbdseu",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "has_voice": false,
+      "has_kb": true
+    }
+  ]
+}

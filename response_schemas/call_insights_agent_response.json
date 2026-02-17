@@ -1,0 +1,22 @@
+{
+  "agent_name": "Call Insights Agent",
+  "agent_id": "6994b9c5fcfde4a00291edbc",
+  "description": "Chat-based agent on the dashboard that helps the business owner query and summarize call logs, transcripts, and caller trends from stored call data",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "insights": "string",
+    "data_points": "string",
+    "recommendations": "string",
+    "follow_up_actions": "string"
+  },
+  "example_response": {
+    "summary": "sample string",
+    "insights": "sample string",
+    "data_points": "sample string",
+    "recommendations": "sample string",
+    "follow_up_actions": "sample string"
+  }
+}
